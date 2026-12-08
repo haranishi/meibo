@@ -1,5 +1,7 @@
 # meibo（仮名）— 営業リスト向けの、速い CRM
 
+> **移転しました / Moved：** このリポジトリは [haranishi/oss-apps の `apps/meibo/`](https://github.com/haranishi/oss-apps/tree/main/apps/meibo) へ移しました（2026年12月）。開発と、Issue・PR の受け付けは移転先で続けます。ここは、それまでの記録として読み取り専用で残しています。 Development continues in [haranishi/oss-apps](https://github.com/haranishi/oss-apps/tree/main/apps/meibo); this repository is kept as a read-only record.
+
 > 開発中の初期版です。名前は仮称で、商標の正式照合は完了していません。企業データは同梱しません。
 
 営業リストから新規開拓する個人や小チームのためのCRMです。RustとSQLiteを使い、取引先・活動・商談、CSV、公的データ取込、独自項目、架電モード、HTTP API、MCPを提供します。招待制サービスの自己ホスト構成もあります。性能は下記の合成データで測定した範囲です。
